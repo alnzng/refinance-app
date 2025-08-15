@@ -279,14 +279,14 @@ def run_streamlit_app() -> None:
         term_years = st.number_input("Term (years)", min_value=1, value=30, step=1)
         refi_fees = st.number_input(
             "Upfront Costs (fees; negative = credits) ($)",
-            value=-5000.0,
+            value=0.0,
             step=500.0,
             format="%.2f",
         )
         custom_refi_pmt = st.number_input(
             "Custom Refi Monthly ($) — Scenario D",
             min_value=0.0,
-            value=20_000.0,
+            value=15_119.22,
             step=100.0,
             format="%.2f",
         )
@@ -295,7 +295,7 @@ def run_streamlit_app() -> None:
         payoff_years = st.number_input(
             "Plan to fully pay off in N years (optional)",
             min_value=0,
-            value=0,
+            value=30,
             step=1,
             help="If > 0, we show interest and total cost assuming you clear the loan by this horizon, with a final balloon if needed.",
         )
